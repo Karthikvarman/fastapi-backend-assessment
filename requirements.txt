@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+sqlmodel
+asyncpg
+httpx
+python-dotenv
+pytest
+pytest-asyncio
+greenlet
+aiosqlite
